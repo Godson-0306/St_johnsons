@@ -19,6 +19,18 @@ export const looks = [
  ['pinstripe','Pinstripe wrap jacket','Finished with a white flower.',true],
  ['maroon','Wine double-breasted','White satin lapels and bow tie.',true],
  ['sketch','Sketch to garment','From drawing to finished piece.',true],
+  ['skyblue','Sky blue butterfly suit','Flared suit with serpentine cord and butterflies.'],
+ ['magenta','Magenta wrap jacket','White pointed collar and black tie.',true],
+ ['artpanel','Art panel set','A painted panel, from fitting to runway.',true],
+ ['denim','Denim lapel jacket','Black tailoring cut with denim.',true],
+ ['agbada','Royal purple agbada','Flowing ceremonial set in purple.',true],
+ ['midnight','Evening tuxedo','Sharp lapels and bow tie.',true],
+ ['silver','Silver embellished suit','Dark stones on pale grey.',true],
+ ['skeleton','Skeleton suit','A bold white bone design on black.',true],
+ ['spikes','Studded brown jacket','Rows of raised studs, close up.',true],
+ ['skyfilm','Sky blue, behind the scenes','The blue suit on set.',true],
+ ['starburst','Starburst waistcoat set','Jewelled motifs with a matching tie.',true],
+ ['rosette','Rosette suit, sketch to finish','From drawing to finished garment.',true],
 ].map(([id,name,note,video])=>({id,name,note,video:!!video}));
 export const wa = (t='Hello ST_JOHNSONS, I would like to make an enquiry.') =>
  `https://wa.me/2349014414707?text=${encodeURIComponent(t)}`;
