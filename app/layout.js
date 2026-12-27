@@ -10,6 +10,6 @@ export default function Layout({children}){return(<html lang="en"><head>
 <footer id="contact"><img src="/img/logo.png" alt="ST_JOHNSONS Zuriel"/>
 <address>No 50 St. Michael’s Road,<br/>Aba, Abia State</address>
 <p><a href="tel:+2348134130076">+234 813 413 0076</a><br/><a href="https://wa.me/2349014414707">WhatsApp +234 901 441 4707</a></p>
-<p><a href="https://instagram.com/official.st.johnsons">Instagram</a><br/><a href="https://tiktok.com/@st_johnsons">TikTok</a></p>
+<p><a href="https://instagram.com/official.st.johnsons">Instagram: official.st.johnsons</a><br/><a href="https://tiktok.com/@st_johnsons">TikTok: st_johnsons</a></p>
 <small>© 2026 ST_JOHNSONS. We are not just creating clothes; we are creating an identity.</small></footer>
 </body></html>)}
